@@ -1,6 +1,6 @@
 #Basic of terminal
 
-Pwd
+Pwd -> Print Working Directory
 ~ → pwd
 /Users/iamcoder
 --
