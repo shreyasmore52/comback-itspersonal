@@ -1,0 +1,29 @@
+ls -l -> which show the permission and owner of that file/folder and last modifed time of that directory
+eg. /*
+    drwxr-xr-x@ 4 iamcoder  staff   128 Nov 29 19:07 Devops
+*/
+--
+ls -r -> it reverseOrder the files lestupdate to lastupdate
+ls -R -> Which give deatails of all subDir present that folder
+eg. /*
+    WebDev/landing-page/clone/basic-week1:
+    visualstudiocode	zerodha
+
+    WebDev/landing-page/clone/basic-week1/visualstudiocode:
+    index.css		index.html		referenceImg.png
+
+    WebDev/landing-page/clone/basic-week1/zerodha:
+    i.json		index.css	index.html
+*/
+--
+ls -t -> Which show what was the last modify time in sequence
+eg./*
+    iamcoder@iamcoder-MacBook-Air Code % ls -lt DevOps
+    total 0
+    drwxr-xr-x@ 3 iamcoder  staff   96 Nov 29 19:07 week2-introdevops-VMs
+    drwxr-xr-x@ 4 iamcoder  staff  128 Nov 29 19:05 basicweek1
+    shreyasdilipmore@Shreyass-MacBook-Air Code %
+*/
+--
+ls -a -> Show all hidden files in that directory like .env
+ls -s -> Show the size of that files present
