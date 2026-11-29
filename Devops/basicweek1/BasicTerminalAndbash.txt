@@ -1,0 +1,67 @@
+#Basic of terminal
+
+Pwd
+~ → pwd
+/Users/iamcoder
+--
+CD - change directory
+~ → cd Desktop
+~/Desktop → ls
+~/Desktop → pwd
+/Users/iamcoder/Desktop
+--
+LS - Listing all the file in current folder
+~/Desktop → ls
+testfile.js
+--
+MKDIR - make directory used to create new folder in that current state
+~/Desktop → mkdir testFile
+~/Desktop → ls
+testFile	testfile.js
+
+--
+TOUCH - to make file
+--
+cat - it print content in file
+vi - let edit file on terminal -> to esc in vi type escbtn and then in keybord type :wq! which tell vi to save changes inside this file .
+--
+~/Desktop → vi testfile.js
+~/Desktop → cat testfile.js
+Hi There This is my first program in vi
+~/Desktop →
+--
+mv -> to move the files or folder one to another | How to do that mv "thefilewanttomove" "thedestination" is also used to rename file or folder
+~/Desktop → mv testFile testTs
+~/Desktop → ls
+s3.js	testTs
+~/Desktop → mv testfile.js testFile
+~/Desktop → ls
+testFile
+~/Desktop → cd testFile
+~/Desktop/testFile → ls
+testfile.js
+~/Desktop/testFile →
+--
+cp -> copy files
+~/Desktop/testFile → touch s3.js
+~/Desktop/testFile → mv s3.js ..
+~/Desktop → ls
+s3.js		testFile
+~/Desktop → cd testFile
+~/Desktop/testFile → ls
+s3.js		testfile.js
+~/Desktop/testFile →
+--
+#not related to terminal it related node.js
+~/Desktop → node
+Welcome to Node.js v26.13.1.
+Type ".help" for more information.
+> console.log("Hello World")
+Hello World
+undefined
+> .exit
+~/Desktop →
+
+--
+npm -> node package manager
+we find all files in npm registry
