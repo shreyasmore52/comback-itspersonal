@@ -93,3 +93,31 @@ head -> to see first few lines present in that file
 head filename
 tail -> to see last few lines present in that file
 head -15 numbers.txt -> or we can see exact lines presnet there
+--
+wc numbers.txt -> number of line( l ) / words ( w ) / charecters ( c )in that file .
+31      31      84 numbers.txt
+--
+grep
+/*
+    grep '2' numbers.txt
+        2
+        12
+        20
+*/
+
+grep -c '1' numbers.txt -> 'c: stands for count in that file'
+grep -h '1' numbers.txt -> 'h: show the match the phrese on that file'
+grep -hi 'o' numbers.txt -> 'when we add "i" : then it show the all posiable matches in that folder related to o charecter'
+grep -hin "1" numbers.txt -> 'when we add "n" : it show that words with exact file no '
+e.g. /*
+1:1
+10:O1N
+11:10
+12:11
+13:S12S
+*/
+grep -no "one" numbers.txt -> 'when we add "o" then it find extct match of that word'
+grep -hinw "one" numbers.txt -> 'when we add "w" this then it show possible output of that word '
+
+--
+history 0 -> tell all typed command we do past
