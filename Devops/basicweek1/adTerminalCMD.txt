@@ -27,3 +27,69 @@ eg./*
 --
 ls -a -> Show all hidden files in that directory like .env
 ls -s -> Show the size of that files present
+--
+grep -> ls -lR | grep filename -> find the file in that dir
+ls *filename -> this is for sepcific folder
+--
+Advance Cat Command
+shreyasdilipmore@Shreyass-MacBook-Air basicweek1 % cat > terminal.txt
+/*
+    add data you want
+*/
+TO Exit this file type ctr + D to exit that mode!
+-
+to add more add on single file do
+cat >> filiname
+/*
+    add data you want
+*/
+TO Exit this file type ctr + D to exit that mode!
+--
+to create multiple files in that folder
+mkdir -p code/html
+mkdir -p code/css
+__ ls -l code
+total 0
+drwxr-xr-x@ 2 iamcoder  staff  64 Dec  1 15:33 css
+drwxr-xr-x@ 2 iamcoder  staff  64 Dec  1 15:32 html
+--
+To Copy Entire Folder one to another
+cp -r testfolder sourcefolder/subfolder
+--
+to remove file
+rm filename
+to delete folder
+rm -r foldername
+--
+chmod - Change File Permission -> like Modify the Read / Write / and execute permissions of a file
+use this
+chmod 'u->user','g->group','o->Others'
+then are you adding( + ) new permissions or removing( - ) a premissions
+then tell what permision do you specify (r->read/ w-write/ x-> execute)
+then specify the destination folder you want
+e.g.
+/*
+    -rw-r--r--@ 1 iamcoder  staff    19 Dec  1 16:08 newscript.sh
+    chmod u+x newscript.sh -> to give p to user
+    -rwxr--r--@ 1 iamcoder  staff    19 Dec  1 16:08 newscript.sh
+    chmod g+wx newscript.sh -> to give p to group
+    -rwxrwxr--@ 1 iamcoder  staff    19 Dec  1 16:08 newscript.sh
+*/
+-
+to numeric digit numbers to execute permissions
+4 - read
+2 - write
+1 - execute
+0 - revoke permissions
+e.g.
+/*
+    chmod 711 newscript.sh
+    -rwx--x--x@ 1 iamcoder  staff    19 Dec  1 16:08 newscript.sh
+    chmod 700 newscript.sh
+    -rwx------@ 1 iamcoder  staff    19 Dec  1 16:08 newscript.sh
+*/
+--
+head -> to see first few lines present in that file
+head filename
+tail -> to see last few lines present in that file
+head -15 numbers.txt -> or we can see exact lines presnet there
