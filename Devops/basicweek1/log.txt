@@ -1,0 +1,32 @@
+TimeStamp           Category Service         Message
+
+2026-12-01 08:01:12 INFO     [AuthService]   User login successful: user_id=101, ip=192.168.1.14
+2026-12-01 08:05:44 WARN     [DiskMonitor]   Disk usage reached 82% on volume /dev/sda1
+2026-12-01 08:12:03 ERROR    [PaymentGateway] Connection timeout after 5000ms for order_id=8841
+2026-12-01 08:15:19 INFO     [CacheWorker]   Cleared 142 expired session keys
+2026-12-01 08:22:50 DEBUG    [QueryEngine]   Executed SELECT * FROM users WHERE id = 1 in 4ms
+2026-12-02 08:30:11 ERROR    [AuthService]   Failed login attempt for user=admin from ip=203.0.113.42
+2026-12-02 08:31:05 ERROR    [AuthService]   Failed login attempt for user=admin from ip=203.0.113.42
+2026-12-02 08:35:27 INFO     [BackupJob]     Daily snapshot completed: backup_2026_12_02.tar.gz
+2026-12-02 09:02:18 WARN     [APIRateLimit]  Client ip=198.51.100.7 exceeded 100 requests/min
+2026-12-02 09:14:55 INFO     [OrderService]  New order created: order_id=8842, items=1, total=$49.99
+2026-12-03 09:20:00 ERROR    [DatabasePool]  Max connections (50) reached; waiting for available slot
+2026-12-03 09:45:33 INFO     [HealthCheck]   All 12 microservices responding with status 200 OK
+2026-12-03 10:01:09 INFO     [AuthService]   User logout: user_id=101, session_duration=7197s
+2026-12-03 10:08:41 DEBUG    [CacheWorker]   Cache hit ratio at 94.6% over last 15 minutes
+2026-12-03 10:15:02 WARN     [MemoryWatch]   Heap memory usage at 78% (1.56GB / 2.00GB)
+2026-12-04 10:22:19 ERROR    [EmailService]  SMTP relay rejected message to user_id=205: 550 Mailbox unavailable
+2026-12-04 10:30:00 INFO     [CronScheduler] Started job=cleanup_temp_files
+2026-12-04 10:30:04 INFO     [CronScheduler] Completed job=cleanup_temp_files, deleted=38 files
+2026-12-04 10:44:51 ERROR    [PaymentGateway] Card declined for order_id=8843, error_code=ERR_INSUFFICIENT_FUNDS
+2026-12-04 11:05:17 INFO     [SearchIndexer] Indexed 1,250 new product records in 320ms
+2026-12-05 11:12:39 WARN     [SSLMonitor]    Certificate for api.example.com expires in 14 days
+2026-12-05 11:19:48 DEBUG    [QueryEngine]   Executed UPDATE orders SET status='shipped' WHERE id = 8842 in 7ms
+2026-12-05 11:33:10 ERROR    [StorageNode]   Checksum mismatch detected on block_id=99102, retrying read
+2026-12-05 11:33:12 INFO     [StorageNode]   Retry succeeded for block_id=99102 on replica-2
+2026-12-05 11:50:25 INFO     [AuthService]   Password reset requested for user_id=312 from ip=192.168.1.88
+2026-12-06 12:04:01 WARN     [APIRateLimit]  Client ip=203.0.113.42 temporarily blocked for 300s
+2026-12-06 12:18:44 ERROR    [WebhookWorker] Delivery failed to https://partner.test/hook (HTTP 502 Bad Gateway)
+2026-12-06 12:30:00 INFO     [HealthCheck]   All 12 microservices responding with status 200 OK
+2026-12-06 12:47:15 DEBUG    [AuthService]   Token refreshed for user_id=104, expires_in=3600s
+2026-12-06 13:02:59 FATAL    [KernelWatch]   Out of memory: Killed process 4412 (worker-node)
