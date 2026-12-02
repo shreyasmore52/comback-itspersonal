@@ -167,4 +167,33 @@ like e.g. /*
 -n (quiet mode, only print what we ask)
 -E (enables ( ) and | cleanly without backslashes).
 2026-12-05.* — Matches the date plus anything after it up to the log level.
+--
+AWK - it is most power full scripting tool use on unix it is self scripting language
+like e.g /*
+	awk [options] script file 
+*/
+
+How Patterns are define: '(pattern) {action}'
+awk '/ERROR/{print $0}' Devops/basicweek1/log_clean.txt -> now we can get all occurences present in that file start with ERROR
+awk '{gsub(/INFO/, "SmartThings")}{print}' Devops/basicweek1/log_clean.txt -> in here we replace things but not save 
+awk 'BEGIN{print "LOG Summery\n------"}{print} END{print "------\nEND OF LOG Summery"}' Devops/basicweek1/log.txt
+-> it just Structure HEAD and FOTTER as we Wish 
+--
+~/Code → awk '{print $1, $2}' Devops/basicweek1/log.txt -> it bring 1st and 2nd line data very usefull for csv files to extract specific data 
+2026-12-01 08:01:12
+2026-12-01 08:05:44
+2026-12-01 08:12:03
+--
+awk -F "," '{print $1, $2}' Devops/basicweek1/log.txt -> use for splite coloums in .csv file
+
+~/Code → awk '{count[$3]++} END {print count["INFO"]}' Devops/basicweek1/log.txt
+12
+-> it print the count of that no in line3 whos name start with info 
+--
+~/Code → awk '$1 > "2026-12-04" {print $0}' Devops/basicweek1/log.txt -> now it show after date 4 till end all rows 
+TimeStamp           Category Service         Message
+2026-12-05 11:12:39 WARN     [SSLMonitor]    Certificate for api.example.com expires in 14 days
+2026-12-06 11:19:48 DEBUG    [QueryEngine]   Executed UPDATE orders SET status='shipped' WHERE id = 8842 in 7ms
+
+
 
