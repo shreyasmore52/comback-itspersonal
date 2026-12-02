@@ -118,6 +118,53 @@ e.g. /*
 */
 grep -no "one" numbers.txt -> 'when we add "o" then it find extct match of that word'
 grep -hinw "one" numbers.txt -> 'when we add "w" this then it show possible output of that word '
-
+grep -v "INFO" log.txt -> 'now this will give all of the deatails apart of "INFO"'
+e.g. /*
+    2026-12-01 08:05:44 WARN     [DiskMonitor]   Disk usage reached 82% on volume /dev/sda1
+    2026-12-01 08:12:03 ERROR    [PaymentGateway] Connection timeout after 5000ms for order_id=8841
+    2026-12-01 08:22:50 DEBUG    [QueryEngine]   Executed SELECT * FROM users WHERE id = 1 in 4ms
+    2026-12-06 13:02:59 FATAL    [KernelWatch]   Out of memory: Killed process 4412 (worker-node)
+*/
+grep -nA 5 ERROR log.txt -> 'this do after the few line it show all lines before that'
 --
 history 0 -> tell all typed command we do past
+--
+use some bash Tips
+#bash is not just command line interface it is also programming language so we can execute some script on it also
+like e.g.
+/*
+    #!/bin/bash
+    echo 'hello world'
+    mkdir automated_dir
+    cd automated_dir && touch newscript_file.txt
+    --
+    TO run this file : bash file_name
+    now it create automated folder here
+*/
+
+--
+grep -A 1 'ERROR' Devops/basicweek1/log.txt -> ' "A" give the ability to see data After the lines and how many rows we want to see'
+grep -B 1 'ERROR' Devops/basicweek1/log.txt -> ' "B" give the ability to see data Before the lines and how many rows we want to see'
+grep -C 1 'ERROR' Devops/basicweek1/log.txt -> ' "C" give the ability to see data in both pattern like prociding and succsiding line we want to see and no of rows in words we have to specify it'
+--
+To Use Substitute Command (s/pattern/replacement/).
+
+sed -n '/ERROR/ p' Devops/basicweek1/log_clean.txt -> this will work in -n will be show all possiable line present '/ERROR is case/ p -> denote to print the lines' file_name_path
+sed 's/WARN/ME/' Devops/basicweek1/log_clean.txt -> this will find the word name WARN/ then replace with this ME.
+sed -ibackup -> this do backup of specific file with out touching main file
+sed '5 s/ERROR/SUBERROR/' Devops/basicweek1/log_clean.txt -> 'this tells code go to on line 5 and then find specific word and replace with we want 
+sed '5,10 s/ERROR/SUBERROR/' Devops/basicweek1/log_clean.txt -> we also give the range of line we want to specify like start with 5th line and end on 10th line 
+sed -n '/2026-12-02.*ERROR/ p' Devops/basicweek1/log_clean.txt -> here we do concat using on specific data we find the error
+like e.g. /*
+	2026-12-02 08:30:11 ERROR    AuthService   Failed login attempt for user=admin from ip=203.0.113.42
+	2026-12-02 08:31:05 ERROR    AuthService   Failed login attempt for user=admin from ip=203.0.113.42
+*/  
+~/Code → sed -nE '/2026-12-05.*(WARN|ERROR)/ p' Devops/basicweek1/log_clean.txt
+like e.g. /*
+	2026-12-05 11:12:39 WARN     SSLMonitor    Certificate for api.example.com expires in 14 days
+	2026-12-05 11:33:10 ERROR    StorageNode   Checksum mismatch detected on block_id=99102, retrying read
+*/
+-n (quiet mode, only print what we ask)
+-E (enables ( ) and | cleanly without backslashes).
+2026-12-05.* — Matches the date plus anything after it up to the log level.
+
