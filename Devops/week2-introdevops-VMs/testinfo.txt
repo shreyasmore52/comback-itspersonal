@@ -1,0 +1,44 @@
+LocalHost -> is loop back address that menas the ip of current machine/location like 127.0.0.1
+- IpV4 -> is something like e.g. /*
+132.11.22.133 -- > this is also ipV4 address
+11.11.22.33 -> this is also ipV4 address
+0.1.2.3 -> this is also ipV4 address
+1001.100.100.1010 -> this is not ipV4 address because an ipV4 address only go 0 to 255 it can only be a 8bits at a time.
+so thing is this can be ipV4 add 0.0.0.0 or 255.255.255.255
+*/
+
+we can see the ~
+~ → cat /etc/hosts
+##
+# Host Database
+#
+# localhost is used to configure the loopback interface
+# when the system is booting.  Do not change this entry.
+##
+127.0.0.1	localhost
+255.255.255.255	broadcasthost
+::1             localhost
+~ →
+--
+~ → cat /etc/hosts
+##
+# Host Database
+#
+# localhost is used to configure the loopback interface
+# when the system is booting.  Do not change this entry.
+##
+127.0.0.1	localhost
+255.255.255.255	broadcasthost
+::1             localhost
+127.0.0.1 follbook.com
+127.0.0.1 www.facebook.com
+
+
+~ → ping www.facebook.com
+PING www.facebook.com (127.0.0.1): 56 data bytes
+Request timeout for icmp_seq 0
+^C
+--- www.facebook.com ping statistics ---
+2 packets transmitted, 0 packets received, 100.0% packet loss
+~ →
+- IpV6 ->
